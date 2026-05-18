@@ -5,6 +5,7 @@ import { Building2, Calendar } from "lucide-react";
 
 interface ExperienceItemProps {
   company: string;
+  subtitle?: string;
   role: string;
   period: string;
   description: string[];
@@ -12,6 +13,7 @@ interface ExperienceItemProps {
 
 const ExperienceItem: React.FC<ExperienceItemProps> = ({
   company,
+  subtitle,
   role,
   period,
   description,
@@ -32,8 +34,11 @@ const ExperienceItem: React.FC<ExperienceItemProps> = ({
             <Building2 className="h-4 w-4" />
             <span className="font-medium text-foreground/80">{company}</span>
           </div>
+          {subtitle && (
+            <p className="mt-1 text-sm text-muted-foreground pl-6">{subtitle}</p>
+          )}
         </div>
-        <div className="flex items-center text-muted-foreground text-sm gap-1">
+        <div className="flex items-center text-muted-foreground text-sm gap-1 shrink-0">
           <Calendar className="h-4 w-4" />
           {period}
         </div>

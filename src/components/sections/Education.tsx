@@ -26,10 +26,10 @@ export function Education() {
             </div>
             <h3 className="mb-2 text-xl font-bold">Education</h3>
             <p className="font-medium text-foreground mb-1">
-              B.Tech in Computer Science and Engineering
+              B.Tech in Computer Science &amp; Engineering
             </p>
             <p className="text-muted-foreground text-sm">
-              Rajiv Gandhi University of Knowledge Technologies
+              Rajiv Gandhi University of Knowledge Technologies (IIIT), Nuzvid, India
             </p>
             <div className="mt-auto pt-6 text-sm font-medium text-muted-foreground">
               Class of 2015
@@ -51,15 +51,19 @@ export function Education() {
             <ul className="flex flex-col gap-3">
               <li className="flex items-start text-muted-foreground">
                 <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
-                3x Employee of the Month
+                3× Employee of the Month — rapid execution of compliance milestones
               </li>
               <li className="flex items-start text-muted-foreground">
                 <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
-                5x Manager Choice Awards
+                5× Manager&apos;s Choice Award — swift resolution of critical production incidents
               </li>
               <li className="flex items-start text-muted-foreground">
                 <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
-                'Unite to Get It Done' Quarterly Award
+                &apos;Unite to Get It Done&apos; Quarterly Award — led cross-functional compliance release
+              </li>
+              <li className="flex items-start text-muted-foreground">
+                <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
+                Technical Excellence Commendation — X-ray vulnerability remediation &amp; engineer onboarding
               </li>
             </ul>
           </motion.div>
@@ -77,16 +81,20 @@ export function Education() {
             </div>
             <h3 className="mb-4 text-xl font-bold">Functional Expertise</h3>
             <p className="text-muted-foreground mb-4">
-              Deep understanding of data privacy and employment compliance.
+              Deep understanding of international data privacy and employment compliance.
             </p>
             <ul className="flex flex-col gap-3 mt-auto">
               <li className="flex items-start text-muted-foreground">
                 <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
-                US Recruitment Compliance (Form I9, E-Verify)
+                GDPR &amp; Regional Data Protection
               </li>
               <li className="flex items-start text-muted-foreground">
                 <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
-                GDPR & Data Protection
+                US Compliance — USCIS Form I-9 &amp; E-Verify
+              </li>
+              <li className="flex items-start text-muted-foreground">
+                <span className="mr-2 mt-1 block h-1.5 w-1.5 shrink-0 rounded-full bg-foreground/40" />
+                WCAG Accessibility Standards
               </li>
             </ul>
           </motion.div>
