@@ -5,118 +5,94 @@ export const expertiseData = [
   {
     title: "Frontend",
     icon: <Layout className="h-6 w-6" />,
-    skills: ["Next.js (App Router)", "React 19", "TypeScript", "Tailwind CSS", "shadcn/ui"],
+    skills: ["Next.js (App Router/SSR)", "React.js", "TypeScript", "JavaScript ES6+", "HTML5 / CSS3"],
   },
   {
     title: "Backend & Cloud",
     icon: <Server className="h-6 w-6" />,
-    skills: ["Node.js", "Java/Spring", "Neon", "AWS (S3, EC2, AppConfig)", "Docker"],
+    skills: ["Node.js / Express.js", "Spring Boot / Hibernate", "AWS (EC2, S3, AppConfig, DynamoDB)", "Azure Blob", "Docker / Jenkins"],
   },
   {
-    title: "AI & Data",
+    title: "AI & ML",
     icon: <Cpu className="h-6 w-6" />,
-    skills: ["RAG Pipelines", "Vector Databases (pgvector)", "NVIDIA NIM", "Llama-3.1", "Ollama"],
+    skills: ["NVIDIA NIM Foundation Models", "AI Code Review Agents", "Conversational AI", "RAG Pipelines", "Generative AI Proof of Concepts"],
   },
   {
-    title: "DevOps & Security",
+    title: "Data & DevOps",
     icon: <Database className="h-6 w-6" />,
-    skills: ["SQL", "Redis", "Jenkins", "CI/CD", "X-ray Security"],
+    skills: ["MySQL / PostgreSQL / DynamoDB", "Redis Caching", "CI/CD (Jenkins, UDeploy)", "GDPR / WCAG / I-9 Compliance", "X-Ray Security Auditing"],
   },
 ];
 
 export const experienceData = [
   {
     company: "Infinite Computer Solutions",
+    subtitle: "Turbify — Cloud-Based Business Solutions",
     role: "Senior Software Engineer",
-    period: "2021 - Present",
+    period: "June 2023 – Present",
     description: [
-      "Lead development on the Turbify SaaS platform, improving scalability and user experience for modern web applications.",
-      "Spearheaded performance optimization initiatives, implementing Redis caching to reduce latency and improve load times by over 40%.",
-      "Resolved critical X-ray security vulnerabilities, ensuring robust protection and adherence to enterprise compliance standards.",
-      "Leveraged background in GDPR compliance and deep security scanning to champion a 'Security-First' approach in modern AI Engineering.",
-      "Architected responsive and highly scalable microservices architecture to support large user bases.",
+      "Architected an AI Code Review Agent using NVIDIA NIM foundation models that analyzes pull requests, flags security risks, and enforces code quality standards — reducing manual review overhead for a team of 10+ engineers.",
+      "Designed and deployed a context-aware Conversational AI chatbot powered by NVIDIA foundation models to streamline internal platform assistance and improve first-contact resolution rates.",
+      "Spearheaded the migration of legacy customer-facing templates from Handlebars.js/Dust.js to Next.js with SSR, directly improving Core Web Vitals scores and reducing page load latency.",
+      "Built scalable Node.js/Express.js microservices deployed on AWS (EC2, S3, AppConfig), integrating SmartyStreets and ZeroBounce for address and email hygiene accuracy.",
+      "Implemented a centralized Redis caching layer that reduced database query overhead and API latencies, increasing throughput under peak load.",
+      "Led systematic X-ray security audits, decoupling deprecated dependencies and patching high-risk npm packages across multiple codebases.",
+      "Tailored GDPR configuration parameters for multi-region deployments and mentored junior developers on secure API integration and efficient UI rendering.",
     ],
   },
   {
-    company: "IBM India",
-    role: "Senior Software Engineer / Software Engineer",
-    period: "2016 - 2021",
+    company: "Infinite Computer Solutions",
+    subtitle: "Onboard — Talent Management Solutions",
+    role: "Senior Software Engineer",
+    period: "October 2021 – June 2023",
     description: [
-      "Key contributor to the 'Onboard' Talent Management project serving high-profile global clients including Best Buy, Disney, and FedEx.",
-      "Led the complete architectural rewrite of legacy applications into a modern stack utilizing React for the frontend and Java/Spring Boot for backend microservices.",
-      "Transitioned from legacy UI paradigms (Handlebars/Dust.js) to modern component-based architectures (React 19, Next.js Streaming), demonstrating a clear evolution in UI performance optimization.",
-      "Implemented seamless RESTful APIs and ensured high code quality through comprehensive testing and CI/CD pipelines.",
-      "Mentored junior developers and established best practices for frontend state management and component reusability.",
+      "Retained in the same product domain following Infinite Computer Solutions' acquisition of IBM's Onboard talent management platform — maintaining institutional knowledge and uninterrupted product delivery.",
+      "Co-led a ground-up rewrite of the onboarding pipeline from legacy JSP/Spring layers into a modern React.js and Spring Boot architecture, reducing corporate licensing overhead and improving codebase maintainability.",
+      "Built configurable UI entry frameworks and server-side validation rules supporting USCIS Form I-9 workflows and automated E-Verify tracking for enterprise clients.",
+      "Engineered multi-region UI patterns enforcing WCAG accessibility standards and European GDPR mandates, expanding compliant product reach across North American and European markets.",
+    ],
+  },
+  {
+    company: "IBM India Pvt. Ltd.",
+    subtitle: "Onboard — Talent Management Solutions",
+    role: "Associate Engineer → Software Engineer → Senior Engineer",
+    period: "January 2016 – September 2021",
+    description: [
+      "Designed, optimized, and deployed RESTful APIs using Spring, Hibernate, and SQL to manage end-to-end onboarding workflows for 150+ global enterprise accounts including Best Buy, FedEx Ground, Disney, and Lowe's.",
+      "Built a custom multi-tenant configuration framework enabling distinct corporate clients to independently configure state, federal, and country-specific regulatory workflows.",
+      "Authored secure reporting modules and data auditing mechanics granting authenticated client administrators controlled visibility into sensitive applicant profile data.",
+      "Managed critical production bugs and emergency escalations under tight SLAs alongside distributed global DevOps teams across multiple time zones.",
     ],
   },
 ];
 
 export const projectsData = [
   {
-    title: "Autonomous AI Code Reviewer",
+    title: "AI Code Review Agent",
     type: "AI Engineering",
-    description: "Built using Next.js 15 (App Router) and NVIDIA NIM (Llama-3.1-70B) for high-performance inference. Implemented Neon Postgres with pgvector to create a RAG-based analysis system that 'remembers' project context. Utilizes GitHub Webhooks and Octokit for real-time code ingestion and Upstash for state management. Provides senior-level feedback on security, performance, and best practices, simulating a human peer-review process.",
-    tags: ["Next.js 15", "NVIDIA NIM", "Llama-3.1", "Neon", "pgvector", "Upstash", "GitHub Webhooks"]
+    description: "Architected using NVIDIA NIM foundation models and Next.js (App Router). The agent autonomously analyzes pull requests, flags security vulnerabilities, enforces code quality standards, and simulates a senior peer-review process — eliminating manual overhead for a 10+ engineer team.",
+    tags: ["NVIDIA NIM", "Foundation Models", "Next.js", "GitHub Webhooks", "Node.js", "AWS"],
+    highlight: true,
   },
   {
-    title: "AI-Driven Chat Application",
-    type: "AI & Modern Stack",
-    description: "A Next.js Proof of Concept (POC) implementing a robust RAG (Retrieval-Augmented Generation) pipeline. Designed to provide context-aware responses by integrating local LLMs like Ollama and Qwen, demonstrating advanced AI capabilities in a modern web interface.",
-    tags: ["Next.js", "RAG Pipeline", "NVIDIA free services", ""]
+    title: "Conversational AI Chatbot",
+    type: "AI & Product",
+    description: "Designed and deployed a context-aware AI chatbot powered by NVIDIA foundation models to streamline internal platform assistance for Turbify. Improved first-contact resolution rates and reduced support response times for customer-facing workflows.",
+    tags: ["NVIDIA NIM", "Conversational AI", "Node.js", "AWS", "Next.js"],
+    highlight: true,
   },
   {
-    title: "Turbify Modernization",
+    title: "Turbify Frontend Modernization",
     type: "Enterprise SaaS",
-    description: "Led the comprehensive revamping of legacy UI components into a modern React-based architecture. A critical aspect of this project was maintaining strict GDPR and data protection compliance throughout the modernization process.",
-    tags: ["React", "UI/UX", "GDPR", "SaaS"]
+    description: "Led the migration of legacy customer-facing templates from Handlebars.js/Dust.js to Next.js with Server-Side Rendering. Improved Core Web Vitals, reduced page load latency, and maintained GDPR compliance across multi-region deployments.",
+    tags: ["Next.js", "SSR", "Node.js", "Redis", "AWS", "GDPR"],
+    highlight: false,
   },
   {
     title: "Acclator",
-    type: "Mobile App",
-    description: "An innovative Android application developed for accent training and language improvement. Successfully integrated Google Speech APIs to provide real-time voice analysis and feedback to users.",
-    tags: ["Android", "Google Speech API", "Mobile"]
-  }
+    type: "Mobile App — Early Career",
+    description: "Co-developed an Android application for language translation and accent coaching during an internship at Krify Software Technologies. Integrated Google Cloud Speech-to-Text and Text-to-Speech APIs to deliver a seamless bilingual user experience.",
+    tags: ["Android", "Google Cloud Speech API", "Java", "Mobile"],
+    highlight: false,
+  },
 ];
-import type { Project } from "@/types/portfolio";
-
-/**
- * Static project data.
- * Replace with CMS/API fetch when ready.
- */
-export const projects: Project[] = [
-  // Add projects here, e.g.:
-  // {
-  //   id: "1",
-  //   title: "My Project",
-  //   slug: "my-project",
-  //   description: "A brief description of the project.",
-  //   technologies: ["Next.js", "TypeScript", "Tailwind CSS"],
-  //   category: "web-app",
-  //   thumbnailUrl: "/assets/images/project-thumb.jpg",
-  //   featured: true,
-  //   startDate: "2024-01-01",
-  //   status: "completed",
-  // },
-];
-
-/**
- * Get all projects, optionally filtered by category.
- */
-export function getProjects(category?: string): Project[] {
-  if (!category) return projects;
-  return projects.filter((p) => p.category === category);
-}
-
-/**
- * Get a single project by its slug.
- */
-export function getProjectBySlug(slug: string): Project | undefined {
-  return projects.find((p) => p.slug === slug);
-}
-
-/**
- * Get only featured projects.
- */
-export function getFeaturedProjects(): Project[] {
-  return projects.filter((p) => p.featured);
-}

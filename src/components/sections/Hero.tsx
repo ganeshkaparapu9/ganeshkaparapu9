@@ -29,7 +29,7 @@ export function Hero() {
         </h2>
 
         <p className="max-w-2xl text-lg sm:text-xl text-muted-foreground leading-relaxed mb-10">
-          10 years of experience building scalable enterprise SaaS and modern AI-integrated web applications.
+          10+ years designing, scaling, and modernizing global SaaS platforms. Currently pioneering generative AI solutions with NVIDIA foundation models — including autonomous AI Code Review Agents and Conversational AI systems.
         </p>
 
         <div className="flex flex-wrap items-center justify-center gap-4">
@@ -41,7 +41,7 @@ export function Hero() {
             <ChevronRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" />
           </a>
           <a
-            href="mailto:Ganesh.Kaparapu@infinite.com"
+            href="mailto:ganeshkaparapu9@gmail.com"
             className="flex h-12 items-center justify-center rounded-full border border-border bg-background px-8 text-sm font-medium transition-all hover:bg-muted hover:scale-105"
           >
             Contact Me

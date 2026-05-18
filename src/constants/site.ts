@@ -4,7 +4,7 @@ export const siteConfig: SiteConfig = {
   name: "Ganesh Kaparapu",
   title: "Ganesh Kaparapu - Senior Full Stack Developer",
   description:
-    "Portfolio of Ganesh Kaparapu, Senior Full Stack Developer with 10 years of experience building scalable enterprise SaaS and AI-integrated applications.",
+    "Portfolio of Ganesh Kaparapu, Senior Full Stack Developer with 10+ years of experience designing, scaling, and modernizing global SaaS platforms — and pioneering generative AI solutions with NVIDIA foundation models.",
   url: "https://ganeshkaparapu.dev",
   socials: [
     {
